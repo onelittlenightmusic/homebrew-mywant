@@ -5,23 +5,23 @@
 class MywantRpg < Formula
   desc "MyWant RPG plugin - CLI interface to the skills-rpg game server"
   homepage "https://github.com/onelittlenightmusic/skills-rpg"
-  version "0.1.41"
+  version "0.1.42"
   license "MIT"
 
   depends_on "mywant"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/onelittlenightmusic/skills-rpg/releases/download/v0.1.41/mywant-rpg_0.1.41_darwin_amd64.tar.gz"
-      sha256 "75c60b546d8e46a10d7683a436c61b6238a3e02b4519f0a5be319c6e97bc0866"
+      url "https://github.com/onelittlenightmusic/skills-rpg/releases/download/v0.1.42/mywant-rpg_0.1.42_darwin_amd64.tar.gz"
+      sha256 "e828001dc144e4d7208e0c4142f9dbfc1732ded16e9216a4ab9f62d6f1493056"
 
       define_method(:install) do
         bin.install "mywant-rpg"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/onelittlenightmusic/skills-rpg/releases/download/v0.1.41/mywant-rpg_0.1.41_darwin_arm64.tar.gz"
-      sha256 "16fccd266b4020c7360c25395bf8987a996ec31992eaa17bff25384ca76c105a"
+      url "https://github.com/onelittlenightmusic/skills-rpg/releases/download/v0.1.42/mywant-rpg_0.1.42_darwin_arm64.tar.gz"
+      sha256 "540beb74c8fb43cd644952247d427237b0578d36ae6e19d056341cbd157bef7d"
 
       define_method(:install) do
         bin.install "mywant-rpg"
@@ -31,15 +31,15 @@ class MywantRpg < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/onelittlenightmusic/skills-rpg/releases/download/v0.1.41/mywant-rpg_0.1.41_linux_amd64.tar.gz"
-      sha256 "d734561ecfa87e6c2d0c37aba40d4c055abaf93fc875fee1c83ba64c84c69a49"
+      url "https://github.com/onelittlenightmusic/skills-rpg/releases/download/v0.1.42/mywant-rpg_0.1.42_linux_amd64.tar.gz"
+      sha256 "9bf549bfebd72d00c1c71d61ca437dbbeea189d206d3ad7f515317614500cd64"
       define_method(:install) do
         bin.install "mywant-rpg"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/onelittlenightmusic/skills-rpg/releases/download/v0.1.41/mywant-rpg_0.1.41_linux_arm64.tar.gz"
-      sha256 "45d2fc5d21d474d97edc8a1454bdf94be315d130bcf8726741212d2cdc0e080f"
+      url "https://github.com/onelittlenightmusic/skills-rpg/releases/download/v0.1.42/mywant-rpg_0.1.42_linux_arm64.tar.gz"
+      sha256 "1b0e4377a53e29845ccf828ed92efa7d9ca6c298a2b88cf81b58e1a14324243a"
       define_method(:install) do
         bin.install "mywant-rpg"
       end
