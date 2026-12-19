@@ -13,7 +13,7 @@ class MywantGui < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.401/mywant-gui_0.6.401_darwin_amd64.tar.gz"
-      sha256 "9daabe6af3e64c20e1e6ba3f264acc7d87ef02f44aa47d0a4ea7aec6abfb89ef"
+      sha256 "2d2c7b712a82e208aadb5e994a1896b2ead3fe8884fe2110bda436b15fa10c8e"
 
       define_method(:install) do
         bin.install "mywant-gui"
@@ -21,7 +21,7 @@ class MywantGui < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.401/mywant-gui_0.6.401_darwin_arm64.tar.gz"
-      sha256 "ed5aeb2010223dc55ce30b8bd0e1e9ffc20cdc57f7421fc7a90b66467b2b3c5a"
+      sha256 "851fcf1ba1076e91b258415a0eea0390c7a0c49d541c6ab84ba27f357743bc3a"
 
       define_method(:install) do
         bin.install "mywant-gui"
@@ -32,14 +32,14 @@ class MywantGui < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.401/mywant-gui_0.6.401_linux_amd64.tar.gz"
-      sha256 "1f9af38950e75027142c626a64d7fd91793b069d678143cf70708c3c191a5e81"
+      sha256 "8c2bbfb0f3485c4e2d9a00dc8264a1c57dac28cd555aa8009eb8c3a19cea8085"
       define_method(:install) do
         bin.install "mywant-gui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.401/mywant-gui_0.6.401_linux_arm64.tar.gz"
-      sha256 "39ce26660e9222854719c8544b0974f9af28fdd18bf5b2e3361e2aca4e7b1ee4"
+      sha256 "4df562aeaf941d6e6d209bc4c4f884b8103fed75ae3cc38e08ee8a728d4444bc"
       define_method(:install) do
         bin.install "mywant-gui"
       end
