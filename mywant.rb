@@ -5,21 +5,21 @@
 class Mywant < Formula
   desc "Declarative chain programming system - express what you want via YAML, autonomous agents execute it"
   homepage "https://github.com/onelittlenightmusic/MyWant"
-  version "0.17.225"
+  version "0.17.226"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/onelittlenightmusic/MyWant/releases/download/v0.17.225/mywant_0.17.225_darwin_amd64.tar.gz"
-      sha256 "92b522f3f2ad144462feb3dbef194ba5eb5684b913da8c562ff64734fefd60e7"
+      url "https://github.com/onelittlenightmusic/MyWant/releases/download/v0.17.226/mywant_0.17.226_darwin_amd64.tar.gz"
+      sha256 "65b9397d217eca86bcf88a5849462b5c7442b24163e97e4d83d76138627ee72c"
 
       define_method(:install) do
         bin.install "mywant"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/onelittlenightmusic/MyWant/releases/download/v0.17.225/mywant_0.17.225_darwin_arm64.tar.gz"
-      sha256 "31ce0ecd69f52049d6541fe2401ce5cff1bf4e97fe4b6ee054d3aaee99c8a15e"
+      url "https://github.com/onelittlenightmusic/MyWant/releases/download/v0.17.226/mywant_0.17.226_darwin_arm64.tar.gz"
+      sha256 "5b13a61ded783add79219bd05f40597d60b3404bfde896e56f0b70c6c2e74a45"
 
       define_method(:install) do
         bin.install "mywant"
@@ -29,15 +29,15 @@ class Mywant < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/onelittlenightmusic/MyWant/releases/download/v0.17.225/mywant_0.17.225_linux_amd64.tar.gz"
-      sha256 "d869113489dc3d42035b052d573a3c76c23ab9d9daf875af608c4092582bd1ce"
+      url "https://github.com/onelittlenightmusic/MyWant/releases/download/v0.17.226/mywant_0.17.226_linux_amd64.tar.gz"
+      sha256 "527cb1ef6fbee4fd7dab3c489705fa5e10356be0de298951b44d3f74b9ae484c"
       define_method(:install) do
         bin.install "mywant"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/onelittlenightmusic/MyWant/releases/download/v0.17.225/mywant_0.17.225_linux_arm64.tar.gz"
-      sha256 "03f42a1a764a87ee12cd21c3c1e4f88378d6c9619264a4d186272b0e37441ad1"
+      url "https://github.com/onelittlenightmusic/MyWant/releases/download/v0.17.226/mywant_0.17.226_linux_arm64.tar.gz"
+      sha256 "5e638a1e4d743ccb07201c9b87c6a4e7a03dc7b84fb65d4ed69a2631bb93c36a"
       define_method(:install) do
         bin.install "mywant"
       end
