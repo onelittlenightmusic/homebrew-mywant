@@ -5,7 +5,7 @@
 class MywantGuiex < Formula
   desc "The MyWant canvas — board, kata, characters and the robot — as an extension of mywant-gui, and its CLI (mywant guiex)"
   homepage "https://github.com/onelittlenightmusic/mywant-gui-dist"
-  version "0.6.431"
+  version "0.6.432"
   license "MIT"
 
   depends_on "mywant"
@@ -13,8 +13,8 @@ class MywantGuiex < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/onelittlenightmusic/mywant-gui-dist/releases/download/v0.6.431/mywant-guiex_0.6.431_darwin_amd64.tar.gz"
-      sha256 "47539a6337ec9a56ee71e6e32d7613be209a9385fd6dbe030ced45787fade4e8"
+      url "https://github.com/onelittlenightmusic/mywant-gui-dist/releases/download/v0.6.432/mywant-guiex_0.6.432_darwin_amd64.tar.gz"
+      sha256 "264f23e2a6ff92108d1bc8d5554eeee295fc8c1aa5512a5d5dd06d9ea96020f6"
 
       define_method(:install) do
         bin.install "mywant-guiex"
@@ -25,8 +25,8 @@ class MywantGuiex < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/onelittlenightmusic/mywant-gui-dist/releases/download/v0.6.431/mywant-guiex_0.6.431_darwin_arm64.tar.gz"
-      sha256 "7252211c80c6095f86dc70f0593b164dbfa2814f3086891bb2340074d8a33242"
+      url "https://github.com/onelittlenightmusic/mywant-gui-dist/releases/download/v0.6.432/mywant-guiex_0.6.432_darwin_arm64.tar.gz"
+      sha256 "d0b82b4b8ae08762e0f0e4a19f85c79fa73abba2806df848c70c173962bdad17"
 
       define_method(:install) do
         bin.install "mywant-guiex"
@@ -40,8 +40,8 @@ class MywantGuiex < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/onelittlenightmusic/mywant-gui-dist/releases/download/v0.6.431/mywant-guiex_0.6.431_linux_amd64.tar.gz"
-      sha256 "b8f83c6d7b9e82085591c53a6a899841761e114266ab98ab7160932fc8beaf74"
+      url "https://github.com/onelittlenightmusic/mywant-gui-dist/releases/download/v0.6.432/mywant-guiex_0.6.432_linux_amd64.tar.gz"
+      sha256 "1a884c841acbf5fc1312715f11d99e67fbca47bb6d3d1f032d77b9803af93b10"
       define_method(:install) do
         bin.install "mywant-guiex"
         # The canvas, where mywant-gui looks for extensions under Homebrew's
@@ -51,8 +51,8 @@ class MywantGuiex < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/onelittlenightmusic/mywant-gui-dist/releases/download/v0.6.431/mywant-guiex_0.6.431_linux_arm64.tar.gz"
-      sha256 "9667cf390cf39dd321b1e200340d375fb192a37d4596abb0011f93d36868e73d"
+      url "https://github.com/onelittlenightmusic/mywant-gui-dist/releases/download/v0.6.432/mywant-guiex_0.6.432_linux_arm64.tar.gz"
+      sha256 "2d75b23b9c1331307d342fac02d15f168f64c34d9a02e331c9b46c3e77c9c9eb"
       define_method(:install) do
         bin.install "mywant-guiex"
         # The canvas, where mywant-gui looks for extensions under Homebrew's
