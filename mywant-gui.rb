@@ -5,23 +5,23 @@
 class MywantGui < Formula
   desc "MyWant GUI server — serves the web frontend and proxies API requests to the MyWant backend"
   homepage "https://github.com/onelittlenightmusic/mywant-gui"
-  version "0.6.442"
+  version "0.6.443"
   license "MIT"
 
   depends_on "mywant"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.442/mywant-gui_0.6.442_darwin_amd64.tar.gz"
-      sha256 "d67e23da1bb2c75f162722b8cecab1890bff98be725424f784eff5721af32b1b"
+      url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.443/mywant-gui_0.6.443_darwin_amd64.tar.gz"
+      sha256 "0eaa1d45fc68c199e0cf106689b96a7f0c6d62576e94d2dcf0fcab7d66b7d13d"
 
       define_method(:install) do
         bin.install "mywant-gui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.442/mywant-gui_0.6.442_darwin_arm64.tar.gz"
-      sha256 "db72615fe685e68487bd77a1715ba5c4b08f0d1a1c952b54b7e77e215554a266"
+      url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.443/mywant-gui_0.6.443_darwin_arm64.tar.gz"
+      sha256 "83ad60f4dee19929b8de59ad440d4ae88acbcf2660040a878256d19e860e49a6"
 
       define_method(:install) do
         bin.install "mywant-gui"
@@ -31,15 +31,15 @@ class MywantGui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.442/mywant-gui_0.6.442_linux_amd64.tar.gz"
-      sha256 "b3f176f7cda5df44711a31fda854e51e8e3034b5369be80f06d41769e0c4910c"
+      url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.443/mywant-gui_0.6.443_linux_amd64.tar.gz"
+      sha256 "f712f133778740e56f4d24d6ecef8203310048e9aedd71853586dce7d675295b"
       define_method(:install) do
         bin.install "mywant-gui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.442/mywant-gui_0.6.442_linux_arm64.tar.gz"
-      sha256 "61feac96ee67d2c87983d47a833f10f853d18446e0be2f178a5465a2e4b33abd"
+      url "https://github.com/onelittlenightmusic/mywant-gui/releases/download/v0.6.443/mywant-gui_0.6.443_linux_arm64.tar.gz"
+      sha256 "eb4a4ee658df6cfaf5a92e1454f7ada553a6192129a763cf37ba9dc14068966a"
       define_method(:install) do
         bin.install "mywant-gui"
       end
